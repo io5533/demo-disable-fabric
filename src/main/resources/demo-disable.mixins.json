@@ -3,7 +3,7 @@
 	"package": "io5533.demodisable.mixin",
 	"compatibilityLevel": "JAVA_17",
 	"mixins": [
-		"ExampleMixin"
+		"DisableDemo"
 	],
 	"injectors": {
 		"defaultRequire": 1
