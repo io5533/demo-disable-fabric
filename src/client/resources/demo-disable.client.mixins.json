@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "io5533.demodisable.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"DisableDemo"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

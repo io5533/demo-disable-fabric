@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "demo-disable",
+	"version": "${version}",
+	"name": "Demo Disable",
+	"description": "This mod disables the demo mode",
+	"authors": [
+		"io5533"
+	],
+	"contact": {
+		"homepage": "https://github.com/io5533/demo-disable-fabric",
+		"sources": "https://github.com/io5533/demo-disable-fabric"
+	},
+	"license": "MIT",
+	"icon": "icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "demo-disable.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
