@@ -1,4 +1,4 @@
-package io5533.demodisable.client.mixin;
+package io5533.demodisable.mixin;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.main.GameConfig;
